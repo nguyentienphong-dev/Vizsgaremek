@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PlayerVerdict.CON\\PlayerVerdict.CON.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PlayerVerdict.API\\PlayerVerdict.API.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      }
+    ]
+  }
+]
