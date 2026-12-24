@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "PlayerVerdict.API.Controllers.JatekOldalController",
+    "Method": "GetAll",
+    "RelativePath": "api/jatekOldal",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PlayerVerdict.API.Controllers.JatekOldalController",
+    "Method": "GetById",
+    "RelativePath": "api/jatekOldal/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

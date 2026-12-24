@@ -1,0 +1,13 @@
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\bin\Debug\net8.0\PlayerVerdict.LIB.deps.json
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\bin\Debug\net8.0\PlayerVerdict.LIB.dll
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\bin\Debug\net8.0\PlayerVerdict.LIB.pdb
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVerdict.LIB.csproj.AssemblyReference.cache
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVerdict.LIB.GeneratedMSBuildEditorConfig.editorconfig
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVerdict.LIB.AssemblyInfoInputs.cache
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVerdict.LIB.AssemblyInfo.cs
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVerdict.LIB.csproj.CoreCompileInputs.cache
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVerdict.LIB.dll
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\refint\PlayerVerdict.LIB.dll
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVerdict.LIB.pdb
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\ref\PlayerVerdict.LIB.dll
+D:\bprt\PlayerVerdict.Backend\PlayerVerdict.LIB\obj\Debug\net8.0\PlayerVe.B00A3ACE.Up2Date

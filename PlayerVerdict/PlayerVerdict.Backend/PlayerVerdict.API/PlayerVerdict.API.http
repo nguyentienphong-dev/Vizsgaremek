@@ -1,0 +1,6 @@
+@PlayerVerdict.API_HostAddress = http://localhost:5189
+
+GET {{PlayerVerdict.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

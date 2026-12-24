@@ -1,0 +1,446 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.api\\controllers\\jatekoldalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|solutionrelative:playerverdict.api\\controllers\\jatekoldalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\dto\\service\\servicedtojatekoldalinformacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\dto\\service\\servicedtojatekoldalinformacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\dto\\interface\\iservicedtojatekoldalinformacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\dto\\interface\\iservicedtojatekoldalinformacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicejatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicejatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\data\\playerverdictdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\data\\playerverdictdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\models\\jatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\models\\jatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61328EF5-78ED-81C7-C5F5-63043C5A48EA}|PlayerVerdict.CON\\PlayerVerdict.CON.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.con\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61328EF5-78ED-81C7-C5F5-63043C5A48EA}|PlayerVerdict.CON\\PlayerVerdict.CON.csproj|solutionrelative:playerverdict.con\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\dto\\models\\dtojatekoldalinformacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\dto\\models\\dtojatekoldalinformacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|solutionrelative:playerverdict.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicekiado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicekiado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicevideojatekaruhaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicevideojatekaruhaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicevideojatekaruhazjatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicevideojatekaruhazjatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicekategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicekategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicejatekkategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicejatekkategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicefelhasznalo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicefelhasznalo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\service\\servicefelhasznalojatekertekeles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\service\\servicefelhasznalojatekertekeles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicefelhasznalojatekertekeles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicefelhasznalojatekertekeles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicefelhasznalo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicefelhasznalo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicefejleszto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicefejleszto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicevideojatekaruhazjatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicevideojatekaruhazjatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicevideojatekaruhaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicevideojatekaruhaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicekiado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicekiado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicekategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicekategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicejatekkategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicejatekkategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|c:\\users\\p\\desktop\\playerverdict\\playerverdict.backend\\playerverdict.lib\\interface\\iservicejatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66681160-F6B4-406F-D78A-56506A101C0F}|PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj|solutionrelative:playerverdict.lib\\interface\\iservicejatek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceDTOJatekOldalInformacio.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\DTO\\Service\\ServiceDTOJatekOldalInformacio.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\DTO\\Service\\ServiceDTOJatekOldalInformacio.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\DTO\\Service\\ServiceDTOJatekOldalInformacio.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\DTO\\Service\\ServiceDTOJatekOldalInformacio.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAwwHsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T15:24:49.396Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JatekOldalController.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "RelativeToolTip": "PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:05:06.872Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IServiceDTOJatekOldalInformacio.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\DTO\\Interface\\IServiceDTOJatekOldalInformacio.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\DTO\\Interface\\IServiceDTOJatekOldalInformacio.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\DTO\\Interface\\IServiceDTOJatekOldalInformacio.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\DTO\\Interface\\IServiceDTOJatekOldalInformacio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:22:58.542Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceJatek.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceJatek.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceJatek.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceJatek.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceJatek.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAvwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T15:58:27.811Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerVerdictDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Data\\PlayerVerdictDbContext.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Data\\PlayerVerdictDbContext.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Data\\PlayerVerdictDbContext.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Data\\PlayerVerdictDbContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwCgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:23:00.006Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Jatek.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Models\\Jatek.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Models\\Jatek.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Models\\Jatek.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Models\\Jatek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:24:35.938Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.CON\\Program.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.CON\\Program.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.CON\\Program.cs",
+              "RelativeToolTip": "PlayerVerdict.CON\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T15:02:34.47Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DTOJatekOldalInformacio.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\DTO\\Models\\DTOJatekOldalInformacio.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\DTO\\Models\\DTOJatekOldalInformacio.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\DTO\\Models\\DTOJatekOldalInformacio.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\DTO\\Models\\DTOJatekOldalInformacio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:04:43.975Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Program.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.API\\Program.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Program.cs",
+              "RelativeToolTip": "PlayerVerdict.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:02:02.774Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServiceKiado.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceKiado.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceKiado.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceKiado.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceKiado.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:21:41.3Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServiceVideojatekAruhaz.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhaz.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhaz.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhaz.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhaz.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA4wE4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:21:49.465Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ServiceVideojatekAruhazJatek.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhazJatek.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhazJatek.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhazJatek.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceVideojatekAruhazJatek.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:22:00.013Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServiceKategoria.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceKategoria.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceKategoria.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceKategoria.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceKategoria.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAiwBsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:21:33.212Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ServiceJatekKategoria.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceJatekKategoria.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceJatekKategoria.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceJatekKategoria.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceJatekKategoria.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwE4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:20:58.408Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ServiceFelhasznalo.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceFelhasznalo.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceFelhasznalo.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceFelhasznalo.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceFelhasznalo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wC4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:20:20.035Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ServiceFelhasznaloJatekErtekeles.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceFelhasznaloJatekErtekeles.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Service\\ServiceFelhasznaloJatekErtekeles.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Service\\ServiceFelhasznaloJatekErtekeles.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Service\\ServiceFelhasznaloJatekErtekeles.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wCsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:20:28.258Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IServiceFelhasznaloJatekErtekeles.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceFelhasznaloJatekErtekeles.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceFelhasznaloJatekErtekeles.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceFelhasznaloJatekErtekeles.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceFelhasznaloJatekErtekeles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:19:09.06Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IServiceFelhasznalo.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceFelhasznalo.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceFelhasznalo.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceFelhasznalo.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceFelhasznalo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:18:58.937Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IServiceFejleszto.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceFejleszto.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceFejleszto.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceFejleszto.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceFejleszto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:18:45.8Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IServiceVideojatekAruhazJatek.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhazJatek.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhazJatek.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhazJatek.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhazJatek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:19:50.09Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IServiceVideojatekAruhaz.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhaz.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhaz.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhaz.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceVideojatekAruhaz.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:19:42.116Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IServiceKiado.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceKiado.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceKiado.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceKiado.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceKiado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:19:36.179Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IServiceKategoria.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceKategoria.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceKategoria.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceKategoria.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceKategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:19:30.157Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IServiceJatekKategoria.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceJatekKategoria.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceJatekKategoria.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceJatekKategoria.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceJatekKategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:19:23.632Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IServiceJatek.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceJatek.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.LIB\\Interface\\IServiceJatek.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\Interface\\IServiceJatek.cs",
+              "RelativeToolTip": "PlayerVerdict.LIB\\Interface\\IServiceJatek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:19:17.317Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
