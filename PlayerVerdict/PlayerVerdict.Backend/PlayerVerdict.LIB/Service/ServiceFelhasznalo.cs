@@ -20,31 +20,65 @@ namespace PlayerVerdict.LIB.Service
         // POST
         public int? FelhasznaloHozzaadas(Felhasznalo felhasznalo)
         {
-            throw new NotImplementedException();
+            Felhasznalo? _felhasznalo = _context.felhasznalok.Add(felhasznalo).Entity;
+            if (_felhasznalo != null)
+            {
+                _context.SaveChanges();
+                return _felhasznalo.felhasznaloId;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // GET
         public List<Felhasznalo>? FelhasznalokOsszesLekerdezes()
         {
-            throw new NotImplementedException();
+            List<Felhasznalo>? _felhasznalo = _context.felhasznalok.ToList();
+            if (_felhasznalo != null)
+            {
+                return _felhasznalo;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // GET 1
         public Felhasznalo? FelhasznaloLekerdezesIdAlapjan(int id)
         {
-            throw new NotImplementedException();
+            Felhasznalo? _felhasznalo = _context.felhasznalok.Find(id);
+            if (_felhasznalo != null)
+            {
+                return _felhasznalo;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // PUT
         public Felhasznalo? FelhasznaloModositas(Felhasznalo felhasznalo)
         {
-            throw new NotImplementedException();
+            var _felhasznalo = _context.felhasznalok.Update(felhasznalo);
+            if (_felhasznalo != null)
+            {
+                _context.SaveChanges();
+                return _felhasznalo.Entity;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // DELETE
         public int? FelhasznaloTorlesIdAlapjan(int id)
         {
-            throw new NotImplementedException();
+            Felhasznalo? _felhasznalo = _context.felhasznalok.Find(id);
+            if (_felhasznalo != null)
+            {
+                var result = _context.felhasznalok.Remove(_felhasznalo);
+                _context.SaveChanges();
+                return _felhasznalo.felhasznaloId;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
     }
 }

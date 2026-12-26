@@ -1,5 +1,4 @@
 <Solution>
   <Project Path="PlayerVerdict.API/PlayerVerdict.API.csproj" />
-  <Project Path="PlayerVerdict.CON/PlayerVerdict.CON.csproj" />
   <Project Path="PlayerVerdict.LIB/PlayerVerdict.LIB.csproj" />
 </Solution>

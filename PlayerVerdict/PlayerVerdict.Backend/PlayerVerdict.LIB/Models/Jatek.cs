@@ -9,7 +9,7 @@ namespace PlayerVerdict.LIB.Models
 {
     public class Jatek
     {
-        public int jatekId { get; set; }
+        [Key] public int jatekId { get; set; }
         public string jatekNev { get; set; }
         public string? jatekKepUrl { get; set; }
         public int jatekMegjelenesiEv { get; set; }

@@ -35,6 +35,7 @@ namespace PlayerVerdict.LIB.Service
             List<Fejleszto>? _fejlesztok = _context.fejlesztok.ToList();
             if (_fejlesztok != null)
             {
+                _context.SaveChanges();
                 return _fejlesztok;
             }
             // sikertelen kérés esetén null a vissza térési érték
