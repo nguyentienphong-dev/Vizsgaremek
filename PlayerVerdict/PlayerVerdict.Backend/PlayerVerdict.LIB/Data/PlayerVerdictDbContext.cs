@@ -32,13 +32,11 @@ namespace PlayerVerdict.LIB.Data
             // Módosítsd szükség szerüen
             string server = "localhost";
             string port = "3308";
-            string databse = "playerverdictdb";
+            string database = "playerverdictdb";
             string user = "root";
             string password = "root";
 
-            string connectionString = $"Server={server};Port={port};Database={databse};User={user};Password={password};";
-
-            string _connectionString = $"Server=localhost;Port=3308;Database=playerverdictdb;User=root;Password=root;";
+            string connectionString = $"Server={server};Port={port};Database={database};User={user};Password={password};";
 
             // Adatbázishoz való kapcsolódás
             optionsBuilder.UseMySql(connectionString,ServerVersion.AutoDetect(connectionString));

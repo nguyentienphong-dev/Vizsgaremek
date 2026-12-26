@@ -23,6 +23,7 @@ namespace PlayerVerdict.LIB.Service
             VideojatekAruhazJatek? _videojatekAruhazJatek = _context.videojatekAruhazJatekok.Add(videojatekAruhazJatek).Entity;
             if (_videojatekAruhazJatek != null)
             {
+                _context.SaveChanges();
                 return _videojatekAruhazJatek.jatekId;
             }
             // sikertelen kérés esetén null a vissza térési érték

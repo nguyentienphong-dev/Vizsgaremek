@@ -23,6 +23,7 @@ namespace PlayerVerdict.LIB.Service
             JatekKategoria? _jatekKategoria = _context.jatekKategoriak.Add(jatekKategoria).Entity;
             if (_jatekKategoria != null)
             {
+                _context.SaveChanges();
                 return _jatekKategoria.jatekId;
             }
             // sikertelen kérés esetén null a vissza térési érték

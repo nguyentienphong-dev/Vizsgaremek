@@ -23,6 +23,7 @@ namespace PlayerVerdict.LIB.Service
             Kategoria? _kategoria = _context.kategoriak.Add(kategoria).Entity;
             if (_kategoria != null)
             {
+                _context.SaveChanges();
                 return _kategoria.kategoriaId;
             }
             // sikertelen kérés esetén null a vissza térési érték

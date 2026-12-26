@@ -20,31 +20,65 @@ namespace PlayerVerdict.LIB.Service
         // POST
         public int? FelhasznaloJatekErtekelesHozzaadas(FelhasznaloJatekErtekeles felhasznaloJatekErtekeles)
         {
-            throw new NotImplementedException();
+            FelhasznaloJatekErtekeles? _felhasznaloJatekErtekeles = _context.felhasznaloJatekErtekelesek.Add(felhasznaloJatekErtekeles).Entity;
+            if (_felhasznaloJatekErtekeles != null)
+            {
+                _context.SaveChanges();
+                return _felhasznaloJatekErtekeles.felhasznaloId;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // GET
         public List<FelhasznaloJatekErtekeles>? FelhasznaloJatekErtekelesekOsszesLekerdezes()
         {
-            throw new NotImplementedException();
+            List<FelhasznaloJatekErtekeles>? _felhasznaloJatekErtekeles = _context.felhasznaloJatekErtekelesek.ToList();
+            if (_felhasznaloJatekErtekeles != null)
+            {
+                return _felhasznaloJatekErtekeles;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // GET 1
         public FelhasznaloJatekErtekeles? FelhasznaloJatekErtekelesLekerdezesIdAlapjan(int id)
         {
-            throw new NotImplementedException();
+            FelhasznaloJatekErtekeles? _felhasznaloJatekErtekeles = _context.felhasznaloJatekErtekelesek.Find(id);
+            if (_felhasznaloJatekErtekeles != null)
+            {
+                return _felhasznaloJatekErtekeles;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // PUT
         public FelhasznaloJatekErtekeles? FelhasznaloJatekErtekelesModositas(FelhasznaloJatekErtekeles felhasznaloJatekErtekeles)
         {
-            throw new NotImplementedException();
+            var _felhasznaloJatekErtekeles = _context.felhasznaloJatekErtekelesek.Update(felhasznaloJatekErtekeles);
+            if (_felhasznaloJatekErtekeles != null)
+            {
+                _context.SaveChanges();
+                return _felhasznaloJatekErtekeles.Entity;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
 
         // DELETE
         public int? FelhasznaloJatekErtekelesTorlesIdAlapjan(int id)
         {
-            throw new NotImplementedException();
+            FelhasznaloJatekErtekeles? _felhasznaloJatekErtekeles = _context.felhasznaloJatekErtekelesek.Find(id);
+            if (_felhasznaloJatekErtekeles != null)
+            {
+                var result = _context.felhasznaloJatekErtekelesek.Remove(_felhasznaloJatekErtekeles);
+                _context.SaveChanges();
+                return _felhasznaloJatekErtekeles.felhasznaloId;
+            }
+            // sikertelen kérés esetén null a vissza térési érték
+            return null;
         }
     }
 }

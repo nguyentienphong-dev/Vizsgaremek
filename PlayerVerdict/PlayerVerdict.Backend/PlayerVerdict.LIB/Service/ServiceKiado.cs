@@ -23,6 +23,7 @@ namespace PlayerVerdict.LIB.Service
             Kiado? _kiado = _context.kiadok.Add(kiado).Entity;
             if (_kiado != null)
             {
+                _context.SaveChanges();
                 return _kiado.kiadoId;
             }
             // sikertelen kérés esetén null a vissza térési érték

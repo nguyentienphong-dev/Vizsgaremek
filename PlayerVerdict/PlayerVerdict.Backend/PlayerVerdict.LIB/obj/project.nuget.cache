@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "mDnu7LrLZ3w=",
+  "dgSpecHash": "oqinPYuxg8g=",
   "success": true,
-  "projectFilePath": "C:\\Users\\p\\Desktop\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj",
+  "projectFilePath": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.LIB\\PlayerVerdict.LIB.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\p\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.0\\microsoft.entityframeworkcore.9.0.0.nupkg.sha512",
     "C:\\Users\\p\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\9.0.0\\microsoft.entityframeworkcore.abstractions.9.0.0.nupkg.sha512",

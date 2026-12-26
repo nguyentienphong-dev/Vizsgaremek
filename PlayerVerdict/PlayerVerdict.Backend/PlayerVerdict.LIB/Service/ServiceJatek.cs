@@ -24,6 +24,7 @@ namespace PlayerVerdict.LIB.Service
             Jatek? _jatek = _context.jatekok.Add(jatek).Entity;
             if (_jatek != null)
             {
+                _context.SaveChanges();
                 return _jatek.jatekId;
             }
             return null;

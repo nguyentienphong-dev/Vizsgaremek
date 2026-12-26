@@ -9,6 +9,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+// hozzá adja a PlayerVerdictDbContext contextet a Service-hez
 builder.Services.AddDbContext<PlayerVerdictDbContext>();
 
 var app = builder.Build();
