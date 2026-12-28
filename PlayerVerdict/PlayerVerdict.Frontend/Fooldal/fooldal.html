@@ -8,35 +8,51 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fooldalStyle.css">
+    <script src="fooldalScript.js" defer></script>
 
     <title>PlayerVerdict</title>
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top" data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark">
         <div class="container nav-container">
-            <a class="navbar-brand" href="#fooldal.html">Player Verdict</a>
+
+            <a class="navbar-brand logo" href="#fooldal">
+                <span class="logo-icon">PV</span>
+                <span>Player Verdict</span>
+            </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Navigáció megnyitása">
+
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <div class="collapse navbar-collapse" data-bs-theme="dark" id="navbarNav">
+            <div class="collapse navbar-collapse" id="navbarNav">
 
-                <!-- jatek tartozó menü -->
-                <ul class="navbar-nav ms-auto">
-                    <a class="nav-item nav-link mx-2 active" aria-current="page" href="#fooldal">Rólunk</a>
-                    <a class="nav-item nav-link mx-2 active" href="#jatekKatalogus">Játek Katalógus</a>
+                <ul class="navbar-nav ms-auto me-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fooldal">Rólunk</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#jatekKatalogus">
+                            Játékok
+                        </a>
+                    </li>
                 </ul>
 
-                <!-- fiókhoz tartozó menü -->
-                <div class="navbar-nav ms-auto ">
-                    <button class="nav-item btn btn-outline-light mx-2" href="#">Regisztráció</button>
-                    <button class="nav-item btn btn-outline-secondary mx-2" aria-current=""
-                        href="#">Bejelentkezés</button>
+                <div class="navbar-nav account-buttons">
+                    <a class="btn btn-outline-light mx-2" href="#">
+                        Regisztráció
+                    </a>
+
+                    <a class="btn btn-outline-secondary mx-2" href="#">
+                        Bejelentkezés
+                    </a>
                 </div>
+
             </div>
         </div>
     </nav>
@@ -62,12 +78,14 @@
         <section class="catalogue vh-100 py-5" id="jatekKatalogus">
 
             <div class="sidebar">
-
+                <div class="sidebar-section">
+                </div>
             </div>
 
             <div class="catalogue-content">
                 <header class="section-header">
                     <p class="section-eyebrow">Minden játék</p>
+                    
                     <h2>Kiemelt stratégiai játékok</h2>
                 </header>
 
@@ -98,11 +116,11 @@
 
                             <!--funkció gombok-->
                             <div class="funcionButtons">
-                                <button class="btn btn-outline-secondary" id="">Megtekintés</a>
+                                <button class="btn btn-outline-secondary" onclick="jatekoldalravitel(1)">Megtekintés</a>
                             </div>
                         </div>
                     </div>
-                    
+
                 </div>
 
             </div>
