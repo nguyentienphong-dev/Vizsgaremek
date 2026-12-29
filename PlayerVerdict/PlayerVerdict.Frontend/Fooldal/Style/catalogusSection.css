@@ -1,0 +1,73 @@
+
+@import url(playerVerdictPageStyle.css);
+@import url(kategoriaFillter.css);
+@import url(catalogusSection.css);
+@import url(kartya.css);
+
+/* ==============================
+   MAIN CATALOGUE
+============================== */
+
+.catalogue {
+    width: 100%;
+    max-width: var(--container-width);
+
+    margin: auto;
+    padding: 45px 15px 70px;
+
+    display: grid;
+    grid-template-columns: 175px minmax(0, 1fr);
+    gap: 35px;
+
+    align-items: start;
+
+  
+    border-bottom: 1px solid var(--border);
+    
+}
+
+.catalogue-content {
+    min-width: 0;
+}
+
+
+/* ==============================
+   SECTION HEADER
+============================== */
+
+.section-header {
+    margin-bottom: 40px;
+}
+
+.section-eyebrow {
+    font-size: 9px;
+    color: var(--text-muted);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.section-header h2 {
+    font-family: var(--font-heading);
+    font-size: 31px;
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--text-main);
+}
+
+.game-count {
+    color: var(--text-muted);
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+
+/* ==============================
+   GAME GRID
+============================== */
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}

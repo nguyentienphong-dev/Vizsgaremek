@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Cors;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
 using PlayerVerdict.LIB.Data;
@@ -27,6 +28,7 @@ namespace PlayerVerdict.API.Controllers
             return NotFound();
         }
 
+        [EnableCors("CorsPolicy")]
         [HttpGet("api/jatekOldal/{id:int}")]
         public ActionResult GetById(int id)
         {

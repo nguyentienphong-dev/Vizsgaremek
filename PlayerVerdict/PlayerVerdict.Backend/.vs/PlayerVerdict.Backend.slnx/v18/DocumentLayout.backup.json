@@ -1,12 +1,74 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|c:\\users\\p\\desktop\\vizsgaremekek\\vizsgaremek4\\playerverdict\\playerverdict.backend\\playerverdict.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|solutionrelative:playerverdict.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|c:\\users\\p\\desktop\\vizsgaremekek\\vizsgaremek4\\playerverdict\\playerverdict.backend\\playerverdict.api\\controllers\\jatekoldalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|solutionrelative:playerverdict.api\\controllers\\jatekoldalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|c:\\users\\p\\desktop\\vizsgaremekek\\vizsgaremek4\\playerverdict\\playerverdict.backend\\playerverdict.api\\playerverdict.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4AF19894-0E31-BBAD-D913-1F92E6F48B6C}|PlayerVerdict.API\\PlayerVerdict.API.csproj|solutionrelative:playerverdict.api\\playerverdict.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerVerdict.API.http",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\PlayerVerdict.API.http",
+              "RelativeDocumentMoniker": "PlayerVerdict.API\\PlayerVerdict.API.http",
+              "ToolTip": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\PlayerVerdict.API.http",
+              "RelativeToolTip": "PlayerVerdict.API\\PlayerVerdict.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-29T14:46:43.086Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Program.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.API\\Program.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Program.cs*",
+              "RelativeToolTip": "PlayerVerdict.API\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:29:43.64Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JatekOldalController.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "RelativeDocumentMoniker": "PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\Vizsgaremekek\\Vizsgaremek4\\PlayerVerdict\\PlayerVerdict.Backend\\PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "RelativeToolTip": "PlayerVerdict.API\\Controllers\\JatekOldalController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T21:14:05.969Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

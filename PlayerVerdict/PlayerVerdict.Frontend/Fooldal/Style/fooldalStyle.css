@@ -1,0 +1,329 @@
+
+@import url(playerVerdictPageStyle.css);
+@import url(keresesoMezo.css);
+
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+    min-height: 490px;
+    padding: 145px 20px 55px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    border-bottom: 1px solid var(--border);
+    position: relative;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.hero-eyebrow {
+    color: var(--text-secondary);
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(45px, 6vw, 72px);
+    font-weight: 500;
+    line-height: .95;
+    letter-spacing: -1.5px;
+    color: var(--text-main);
+}
+
+.hero h1 em {
+    display: block;
+    color: #aab8c0;
+    font-weight: 400;
+}
+
+.hero-description {
+    max-width: 470px;
+    margin: 22px auto;
+    color: var(--text-secondary);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+
+
+/* ==============================
+   GAME BUTTONS
+============================== */
+/* 
+.functionButtons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 12px;
+    margin-top: 10px;
+
+    border-top: 1px solid var(--border);
+}
+
+.game-button {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 9px 11px;
+
+    background: transparent;
+    border: 1px solid var(--border-light);
+
+    color: var(--text-secondary);
+
+    font-size: 10px;
+    font-weight: 500;
+
+    transition: all .2s ease;
+}
+
+.game-button span {
+    font-size: 14px;
+    transition: transform .2s ease;
+}
+
+.game-button:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--bg-main);
+}
+
+.game-button:hover span {
+    transform: translateX(4px);
+} */
+
+/* ==============================
+    Ablakok
+============================== */
+
+.jatek-ablak-container {
+    width: 100%;
+    height: 900px;
+}
+
+.jatek-ablak-container object {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.katalogus-ablak-container {
+    width: 100%;
+    height: 900px;
+}
+
+.katalogus-ablak-container object {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 1000px) {
+
+    .catalogue {
+        grid-template-columns: 155px minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .game-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    /* Navbar */
+
+    .navbar {
+        height: auto;
+        min-height: 66px;
+        padding: 10px 0;
+    }
+
+    .navbar .navbar-collapse {
+        padding: 15px 0 5px;
+    }
+
+    .account-buttons {
+        display: flex;
+        flex-direction: row;
+        margin-top: 12px;
+    }
+
+    .account-buttons .btn {
+        margin-left: 0 !important;
+    }
+
+    /* Hero */
+
+    .hero {
+        min-height: auto;
+        padding: 125px 18px 45px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero-description {
+        max-width: 400px;
+    }
+
+    .filter-tags {
+        gap: 6px;
+    }
+
+    /* Catalogue */
+
+    .catalogue {
+        display: block;
+        padding: 30px 16px 50px;
+    }
+
+    /* Sidebar */
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+
+        padding: 0 0 15px;
+        margin-bottom: 28px;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .sidebar-section {
+        margin-bottom: 10px;
+    }
+
+    .sidebar-list {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    /* Game grid */
+
+    .section-header h2 {
+        font-size: 27px;
+    }
+
+    .game-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .game-image {
+        height: 125px;
+    }
+
+    .game-info {
+        padding: 10px !important;
+    }
+
+    .game-title {
+        font-size: 19px;
+    }
+
+    .game-description {
+        font-size: 10px;
+        min-height: 85px;
+    }
+
+    .game-review-count {
+        font-size: 8px;
+    }
+
+    /* Footer */
+
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .search-box {
+        min-height: 44px;
+    }
+
+    .search-box input {
+        font-size: 10px;
+        padding: 0 7px;
+    }
+
+    .search-button {
+        padding: 0 10px;
+        font-size: 9px;
+    }
+
+    .filter-tag {
+        font-size: 8px;
+        padding: 5px 8px;
+    }
+
+    .sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .game-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-image {
+        height: 175px;
+    }
+
+    .game-description {
+        min-height: auto;
+    }
+
+    .game-title {
+        font-size: 22px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}

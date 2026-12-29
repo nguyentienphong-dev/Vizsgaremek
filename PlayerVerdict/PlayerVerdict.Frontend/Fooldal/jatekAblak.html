@@ -6,68 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
 
-    <link rel="stylesheet" href="jatekoldalStyle.css">
-
-    <title>PlayerVerdict</title>
+    <link rel="stylesheet" href="Style/jatekoldalStyle.css">
+    <script src="fooldalScript.js" defer></script>
 </head>
 
 <body>
-
-    <!-- NAVIGATION -->
-    <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark">
-        <div class="container nav-container">
-
-            <a class="navbar-brand logo" href="/PlayerVerdict/PlayerVerdict.Frontend/Fooldal/fooldal.html#fooldal">
-                <span class="logo-icon">PV</span>
-                <span>Player Verdict</span>
-            </a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Navigáció megnyitása">
-
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbarNav">
-
-                <ul class="navbar-nav ms-auto me-4">
-                    <li class="nav-item">
-                        <a class="nav-link" href="/PlayerVerdict/PlayerVerdict.Frontend/Fooldal/fooldal.html#fooldal">Rólunk</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="/PlayerVerdict/PlayerVerdict.Frontend/Fooldal/fooldal.html#jatekKatalogus">
-                            Játékok
-                        </a>
-                    </li>
-                </ul>
-
-                <div class="navbar-nav account-buttons ms-auto">
-                    <a class="btn btn-outline-light mx-2" href="#">
-                        Regisztráció
-                    </a>
-
-                    <a class="btn btn-outline-secondary mx-2" href="#">
-                        Bejelentkezés
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </nav>
-
-
-    <!-- MAIN -->
-    <main class="container game-page">
+    <!--jaték ablak-->
+    <section class="vh-100 pt-10" id="jatekoldal">
 
         <!-- GAME HERO -->
         <section class="game-hero">
 
             <div class="game-cover">
-                <img src="images/europa-universalis.jpg" alt="Europa Universalis IV borító">
+                <img src="images/europa-universalis.jpg" alt=" ">
             </div>
 
             <div class="game-details">
@@ -75,7 +28,9 @@
                 <span class="game-meta">
                     <b class="text-danger">Placeholder: </b>
                     <!--megjelenési év · fejlesztő cég · kiadó cég -->
-                    2013 · Paradox Development Studio · Paradox Interactive
+                    <span id="kiadakasi-ev">2013</span> · 
+                    <span id="fejleszto-ceg">Paradox Development Studio</span> · 
+                    <span id="kiado-ceg">Paradox Interactive</span>
                 </span>
 
                 <h1 class="game-title">
@@ -98,7 +53,7 @@
                     ebben a mély történelmi stratégiai játékban.
                 </p>
 
-                    <!--Játék kategórái-->
+                <!--Játék kategórái-->
                 <div class="game-tags">
                     <span><b class="text-danger">Placeholder: </b>Történelmi</span>
                     <span><b class="text-danger">Placeholder: </b>Stratégia</span>
@@ -185,29 +140,7 @@
 
         </section>
 
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container footer-inner">
-
-            <div class="footer-logo">
-                <span class="logo-icon">PV</span>
-                <span>Player Verdict</span>
-            </div>
-
-            <p>
-                Vélemények és értékelések a gamer világ szolgálatában.
-            </p>
-
-            <small>
-                &copy; 2024 PlayerVerdict. Minden jog fenntartva.
-            </small>
-
-        </div>
-    </footer>
-
+    </section>
 </body>
 
 </html>

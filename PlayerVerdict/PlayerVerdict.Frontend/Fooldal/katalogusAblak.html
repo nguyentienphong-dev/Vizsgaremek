@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
+
+    <link rel="stylesheet" href="Style/catalogusSection.css">
+    <script src="fooldalScript.js"></script>
+</head>
+
+<body>
+    <section class="catalogue vh-100 pt-10" id="jatekKatalogus">
+
+        <div class="sidebar">
+            <div class="sidebar-section">
+            </div>
+        </div>
+
+        <div class="catalogue-content">
+            <header class="section-header">
+                <p class="section-eyebrow">Minden játék</p>
+
+                <h2>Kiemelt stratégiai játékok</h2>
+            </header>
+
+            <!--Kártyák-->
+            <div class="game-grid">
+
+                <div class="card game-card h-100" style="width: 18rem;">
+                    <div class="game-card-image">
+                        <img src="" class="card-img" alt="" onerror="this.remove()">
+                        <p class="game-card-initials" aria-hidden="true"><!--Játék monogramja--></p>
+                    </div>
+                    <div class="card-body game-card-info">
+
+                        <p class="game-card-meta">
+                            <b class="text-danger">Placeholder: </b>a<!--megjelenési év--> | <!--Fejlesztő cég--> |
+                            <!--Kiadó cég-->
+                        </p>
+                        <h3 class="card-title game-card-title">
+                            <b class="text-danger">Placeholder: </b><!--játék címe-->
+                        </h3>
+                        <p class="card-text game-card-description">
+                            <b class="text-danger">Placeholder: </b><!--A játék leírása-->
+                        </p>
+
+                        <!--Kategóriák-->
+                        <div class="game-card-tags">
+                            <span>
+                                <b class="text-danger">Placeholder: </b><!--Egy játék kategóriája--></span>
+                            <span>
+                                <b class="text-danger">Placeholder: </b><!--Egy játék másik kategóriája--></span>
+                        </div>
+
+                        <!--Értékelés-->
+                        <div class="game-card-footer">
+
+                        </div>
+
+                        <!--funkció gombok-->
+                        <div class="funcionButtons">
+                            <button class="btn btn-outline-secondary" onclick="jatekFelhozas(1)">Megtekintés</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+    </section>
+</body>
+
+</html>
