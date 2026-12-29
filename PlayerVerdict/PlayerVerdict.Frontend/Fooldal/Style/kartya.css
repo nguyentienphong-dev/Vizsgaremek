@@ -1,0 +1,175 @@
+
+/* ==============================
+   GAME CARDS
+============================== */
+
+.game-card {
+    min-width: 0;
+
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+
+    color: var(--text-main);
+
+    overflow: hidden;
+
+    transition:
+        border-color .25s ease,
+        transform .25s ease;
+}
+
+.game-card:hover {
+    border-color: var(--border-light) !important;
+    transform: translateY(-3px);
+}
+
+/* Game image */
+
+.game-card-image {
+    height: 145px;
+
+    background: var(--bg-card-image);
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.game-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+.game-card-initials {
+    width: 62px;
+    height: 52px;
+
+    border: 1px solid var(--text-main);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: var(--font-heading);
+    font-size: 27px;
+
+    color: white;
+}
+
+.game-card-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    padding: 4px 8px;
+
+    background: var(--accent);
+    color: var(--bg-main);
+
+    font-size: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+/* Card content */
+
+.game-card-info {
+    padding: 14px !important;
+    background: transparent;
+}
+
+.game-card-meta {
+    color: var(--text-muted);
+    font-size: 9px;
+    letter-spacing: .4px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+.game-card-title {
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.1;
+
+    margin-bottom: 9px;
+
+    color: white;
+}
+
+.game-card-description {
+    color: var(--text-secondary);
+    font-size: 10px;
+    line-height: 1.7;
+
+    min-height: 68px;
+    margin-bottom: 0;
+}
+
+/* Tags */
+
+.game-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+
+    margin: 13px 0;
+}
+
+.game-card-tags span {
+    padding: 4px 7px;
+
+    border: 1px solid var(--border);
+
+    color: var(--text-secondary);
+
+    font-size: 8px;
+    text-transform: uppercase;
+}
+
+/* Rating */
+
+.game-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+
+    padding-top: 10px;
+
+    border-top: 1px solid var(--border);
+}
+
+.rating-card {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    font-size: 10px;
+}
+
+.rating-card-stars {
+    color: #c7d0d4;
+    letter-spacing: 1px;
+    font-size: 12px;
+}
+
+.rating-card-value {
+    color: var(--text-secondary);
+    font-size: 9px;
+}
+
+.game-card-review-count {
+    color: var(--text-muted);
+    font-size: 9px;
+}

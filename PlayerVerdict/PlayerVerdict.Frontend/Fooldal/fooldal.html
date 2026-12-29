@@ -8,14 +8,15 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
 
-    <link rel="stylesheet" href="fooldalStyle.css">
+    <link rel="stylesheet" href="Style/fooldalStyle.css">
+    <link rel="stylesheet" href="Style/jatekoldalStyle.css">
     <script src="fooldalScript.js" defer></script>
 
     <title>PlayerVerdict</title>
 </head>
 
 <body>
-    
+
     <!-- navbar -->
     <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark">
         <div class="container nav-container">
@@ -40,7 +41,11 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#jatekKatalogus">Játékok</a>
+                        <a class="nav-link" href="#jatekKatalogus">Katalógus</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#jatekablak">Játék</a>
                     </li>
                 </ul>
 
@@ -76,65 +81,15 @@
             </div>
         </section>
 
-        <!--Katagógus-->
-        <section class="catalogue vh-100 py-5" id="jatekKatalogus">
-
-            <div class="sidebar">
-                <div class="sidebar-section">
-                </div>
-            </div>
-
-            <div class="catalogue-content">
-                <header class="section-header">
-                    <p class="section-eyebrow">Minden játék</p>
-                    
-                    <h2>Kiemelt stratégiai játékok</h2>
-                </header>
-
-                <div class="game-grid">
-
-                    <div class="card game-card h-100" style="width: 18rem;">
-                        <div class="game-image">
-                            <img src="" class="card-img" alt="" onerror="this.remove()">
-                            <p class="game-initials" aria-hidden="true"><!--Játék monogramja--></p>
-                        </div>
-                        <div class="card-body game-info">
-
-                            <p class="game-meta">
-                            <b class="text-danger">Placeholder: </b>a<!--megjelenési év--> | <!--Fejlesztő cég--> | <!--Kiadó cég-->
-                            </p>
-                            <h3 class="card-title game-title">
-                            <b class="text-danger">Placeholder: </b><!--játék címe--></h3>
-                            <p class="card-text game-description">
-                            <b class="text-danger">Placeholder: </b><!--A játék leírása--></p>
-
-                            <!--Kategóriák-->
-                            <div class="game-tags">
-                                <span>
-                            <b class="text-danger">Placeholder: </b><!--Egy játék kategóriája--></span>
-                                <span>
-                            <b class="text-danger">Placeholder: </b><!--Egy játék másik kategóriája--></span>
-                            </div>
-
-                            <!--Értékelés-->
-                            <div class="game-footer">
-
-                            </div>
-
-                            <!--funkció gombok-->
-                            <div class="funcionButtons">
-                                <button class="btn btn-outline-secondary" onclick="jatekoldalravitel(1)">Megtekintés</a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-            </div>
-
+        <!--Katagógus ablak-->
+        <section class="katalogus-ablak-container" id="jatekKatalogus">
+            <object data="katalogusAblak.html" type="text/html"></object>
         </section>
 
+        <!--jaték ablak-->
+        <section class="jatek-ablak-container" id="jatekablak">
+            <object data="jatekAblak.html" type="text/html"></object>
+        </section>
     </main>
 
 

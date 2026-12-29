@@ -1,6 +1,6 @@
-@PlayerVerdict.API_HostAddress = http://localhost:5189
+@PlayerVerdict.API_HostAddress = https://localhost:7241
 
-GET {{PlayerVerdict.API_HostAddress}}/weatherforecast/
+GET {{PlayerVerdict.API_HostAddress}}/api/jatekOldal/
 Accept: application/json
 
 ###
